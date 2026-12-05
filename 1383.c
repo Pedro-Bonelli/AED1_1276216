@@ -59,7 +59,7 @@ int VerificaLinha(int sudoku[9][9]){
             for(int j = 0; j < 9; j++){
                 int numero = sudoku[i][j];
 
-                if(marca[numero] == 1){
+                if(numero < 1 || numero > 9 || marca[numero] == 1){
                     return 0;
                 }
                 else {
@@ -78,7 +78,7 @@ int VerificaColuna(int sudoku[9][9]){
         for(int i = 0; i < 9; i++){
             int numero = sudoku[i][j];
 
-            if(marca[numero] == 1){
+            if(numero < 1 || numero > 9 || marca[numero] == 1){
                 return 0;
             }
             else{
@@ -99,7 +99,7 @@ int VerificaQuadrante(int sudoku[9][9]){
                 for (int j = 0; j < 3; j++)
                 {
                     int numero = sudoku[m + i][n + j];
-                    if(marca[numero] == 1){
+                    if(numero < 1 || numero > 9 || marca[numero] == 1){
                         return 0;
                     }
                     else{

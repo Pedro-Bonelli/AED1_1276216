@@ -1,6 +1,6 @@
 # Exercícios de AED1 em C
 
-Soluções de exercícios de Algoritmos e Estruturas de Dados I. Os arquivos numerados na raiz são programas independentes; `Testes/teste_filas.c` reúne um teste de filas.
+Soluções de exercícios da matéria, Algoritmos e Estruturas de Dados I.
 
 ## Estrutura
 

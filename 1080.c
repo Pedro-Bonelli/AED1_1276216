@@ -21,6 +21,7 @@ int main(){
     }
 
     maiorV = v[0];
+    pos = 1;
     for (int i = 1; i < 100; i++)
     {
         if (v[i] > maiorV){

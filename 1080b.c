@@ -3,32 +3,29 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Pedro Henrique Bonelli Silva
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1080
-Data        : 24/08/2026
-Objetivo    : Ler 100 inteiros e printar o maior e sua posição.
+Data        : 01/12/2026
+Observacao  : Data referente a ultima alteracao/passagem do codigo
+Objetivo    : Ler 100 inteiros em vetor alocado dinamicamente e printar o maior e sua posicao.
 Dificuldade : 
-Uso de IA   : Não
+Uso de IA   : Para ajustar a alocacao dinamica e deixar no formato do beecrowd
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
+#include <stdlib.h>
 
-int main(){
-    int *v;
-    int n;
+int main() {
+    int n = 100;
+    int *v = malloc(n * sizeof(int));
     int maiorV, pos;
-    
-    scanf("%d", &n);
 
-    v = (int *) malloc(n * sizeof(int));
-
-    for (int i = 0; i < n; i++)
-    {
+    for (int i = 0; i < n; i++) {
         scanf("%d", &v[i]);
     }
 
     maiorV = v[0];
-    for (int i = 1; i < n; i++)
-    {
-        if (v[i] > maiorV){
+    pos = 1;
+    for (int i = 1; i < n; i++) {
+        if (v[i] > maiorV) {
             maiorV = v[i];
             pos = i + 1;
         }
@@ -38,6 +35,6 @@ int main(){
     printf("%d\n", pos);
 
     free(v);
-    
+
     return 0;
 }
